@@ -37,11 +37,15 @@ The application simulates an online shop for guitars and demonstrates backend de
 
 2. Create a MySQL database (for example: `guitar_shop`)  
 
-3. Import the SQL script (if provided in the project)  
+3. Import the provided SQL file:  
+   iteashop.sql  
+
+   Example (via command line):  
+   mysql -u username -p guitar_shop < iteashop.sql  
 
 4. Configure database connection in the application  
    (e.g. in application.properties or similar file)
-
+   
 ### Build and Deploy
 
 1. Build the project:  
